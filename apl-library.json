@@ -1,0 +1,20 @@
+{
+  "name": "tencentcloud_sdk_python_common",
+  "package": "tencentcloud-sdk-python-common",
+  "version": "1.0.0",
+  "title": "مكتبة tencentcloud_sdk_python_common — مكتبة tencentcloud للغة APL للغة APL",
+  "description": "مكتبة tencentcloud للغة APL. كلمات عربية للغة APL تلف حزمة tencentcloud.",
+  "entry": "tencentcloud_sdk_python_common_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tencentcloud-sdk-python-common"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tencentcloud_sdk_python_common"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tencentcloud_sdk_python_common"
+}
